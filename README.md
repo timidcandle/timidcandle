@@ -28,7 +28,7 @@ $\color{#442A61}{\text{so/sp 296}}$ $\color{#602D62}{\text{ENFJ}}$   ﹒⋆   �
 <div align="center">
 <details>
    <summary>$\color{#602D62}{\text{dni}}$</summary>
-  $\color{#A84368}{\text{people that hate on others for absolutely no reason?? I want you to get a life please}}$
+  $\color{#A84368}{\text{people that hate on others for absolutely no reason??}}$
   <br>
 $\color{#A84368}{\text{T.R.A.S.H}}$
   <br>
