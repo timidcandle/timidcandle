@@ -42,8 +42,7 @@ $\color{#A84368}{\text{proshippers/darkshippers}}$
 </p>
 <div align="center">
 <details>
-   <summary>$\color{#602D62}{\text{nominations}}$</summary>
-  @pt-hall-of-fans @marvelous-pt @pt-everypony
+   
   </details>
 </div>
 </p>
