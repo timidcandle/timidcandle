@@ -42,7 +42,12 @@ $\color{#A84368}{\text{proshippers/darkshippers}}$
 </p>
 <div align="center">
 <details>
-   
+   <summary>$\color{#602D62}{\text{nominations}}$</summary>
+  <a href="https://github.com/marvelous-pt" target="_blank">@marvelous-pt</a>$\color{#A84368}{\text{'s Waxwell}}$
+  <br>
+<a href="https://github.com/pt-everypony" target="_blank">@pt-everypony</a>$\color{#A84368}{\text{'s Ink sans}}$
+  <br>
+<a href="https://github.com/pt-hall-of-fans" target="_blank">@pt-hall-of-fans</a> $\color{#A84368}{\text{Waxwells biggest fan}}$
   </details>
 </div>
 </p>
