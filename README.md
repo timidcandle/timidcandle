@@ -25,21 +25,7 @@ $\color{#442A61}{\text{so/sp 296}}$ $\color{#602D62}{\text{ENFJ}}$   ﹒⋆   �
 <sup><sub>Atabook</sub></sup> ⠀ ⠀  ⠀  ⠀ ⠀⠀ ⠀ ⠀⠀ <sup><sub>Strawpage</sub></sup>
 </p>
 
-<div align="center">
-<details>
-   <summary>$\color{#602D62}{\text{dni}}$</summary>
-  $\color{#A84368}{\text{people that hate on others for absolutely no reason??}}$
-  <br>
-$\color{#A84368}{\text{T.R.A.S.H}}$
-  <br>
-$\color{#A84368}{\text{proshippers/darkshippers}}$
-  <br>
-  $\color{#A84368}{\text{zionist}}$
-  <br>
-  $\color{#A84368}{\text{basic dnis.}}$
-  </details>
-</div>
-</p>
+
 <div align="center">
 <details>
    <summary>$\color{#602D62}{\text{nominations}}$</summary>
