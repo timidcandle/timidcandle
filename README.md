@@ -34,7 +34,7 @@ $\color{#A84368}{\text{T.R.A.S.H}}$
   <br>
 $\color{#A84368}{\text{proshippers/darkshippers}}$
   <br>
-  $\color{#A84368}{\text{radical inclusionist , zionist}}$
+  $\color{#A84368}{\text{zionist}}$
   <br>
   $\color{#A84368}{\text{basic dnis.}}$
   </details>
