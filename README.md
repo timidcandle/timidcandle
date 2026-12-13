@@ -1,7 +1,12 @@
 <p align="center">
 <img src="https://i.postimg.cc/4y0m3Q0w/Untitled638-20261213173334.png">
 <br>
-  <a href="https://deadlypperfume.atabook.org/">ata</a> <a href="https://dreamyarrows.straw.page/">strawpg</a>
+<a href="https://deadlypperfume.atabook.org/">
+  <img src="https://i.postimg.cc/YC70X01C/Untitled639-20261213181028.png" alt="https://deadlypperfume.atabook.org/" width=140>
+</a>
+  <a href="https://dreamyarrows.straw.page/">
+  <img src="https://i.postimg.cc/9Q1mJpmx/Untitled639-20261213181112.png" alt="https://dreamyarrows.straw.page/" width=180>
+</a>
 
 </p>
 
