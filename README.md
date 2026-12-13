@@ -2,7 +2,7 @@
 $\color{#A84368}{\text{sprout}}$ 
   $\color{#F5E39E}{\text{and}}$
   $\color{#604E51}{\text{ink sans}}$
-  $\color{#BFD2C0}{\text{kin}}$
+  $\color{#BFD2C0}{\text{kinnie}}$
 </p>
 
 <p align="center">
