@@ -1,4 +1,11 @@
 <p align="center">
+$\color{#A84368}{\text{sprout}}$ 
+  $\color{#F5E39E}{\text{and}}$
+  $\color{#604E51}{\text{ink sans}}$
+  $\color{#BFD2C0}{\text{kin}}$
+</p>
+
+<p align="center">
 <img src="https://i.postimg.cc/4y0m3Q0w/Untitled638-20261213173334.png">
 <br>
 <a href="https://deadlypperfume.atabook.org/">
