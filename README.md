@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1190986590735048739/1583916632722378893/Untitled638_20261215204823.png?ex=6b2820d0&is=6b26cf50&hm=f98e38ec20671e76cccc69979671afd5a711d9559f92c1ff6e3eda8e2ac82e90&">
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/tC60Rypq/Untitled638-20261215204823.png' border='0' alt='Untitled638-20261215204823'></a>
 <br>
 <a href="https://deadlypperfume.atabook.org/">
  <img src="https://i.postimg.cc/YC70X01C/Untitled639-20261213181028.png"  width=140>
